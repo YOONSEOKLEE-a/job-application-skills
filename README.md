@@ -7,21 +7,35 @@
 | [apply](skills/apply/SKILL.md) | 채용 사이트 로그인, 원본 프로필 기반 입력, 전체 이력 누락 점검, 저장·승인된 제출 확인 |
 | [tailored-jasoseo](skills/tailored-jasoseo/SKILL.md) | 경험 근거 정리, 기업·직무별 사례 선택, 자소서 작성·검토·Markdown 보관·DOCX 내보내기 |
 
-## 설치
+## 처음 사용하기
 
-이 저장소를 내려받아 필요한 스킬 폴더를 자신의 Codex 개인 스킬 폴더에 복사하세요. 기존 동명 스킬이 있으면 먼저 백업하고 내용을 비교하세요.
+Codex에서 아래처럼 요청하세요.
 
 ```text
-skills/apply/             → ~/.codex/skills/apply/
-skills/tailored-jasoseo/   → ~/.codex/skills/tailored-jasoseo/
+https://github.com/YOONSEOKLEE-a/job-application-skills 의 skills/apply와 skills/tailored-jasoseo를 개인 스킬로 설치해줘. 기존 동명 스킬이 있으면 덮어쓰지 말고 차이를 알려줘.
 ```
 
-Windows의 `~`는 본인 사용자 홈 폴더입니다. `CODEX_HOME`을 별도로 설정했다면 그 아래 `skills/`를 사용하세요. 설치 뒤 새 대화에서 `$apply` 또는 `$tailored-jasoseo`를 호출하세요.
+직접 설치하려면 두 폴더를 통째로 [Codex 개인 스킬 경로](https://learn.chatgpt.com/docs/build-skills)인 `~/.agents/skills/` 아래에 복사하세요. Windows에서 `~`는 사용자 홈입니다. 기존 `~/.codex/skills/`에 설치한 사용자는 같은 이름으로 중복 설치하지 마세요. 설치 후 새 대화에서 호출하세요. 목록에 없으면 Codex를 다시 여세요.
+
+### 한 번에 설정하기
+
+```text
+$apply 초기 설정해줘
+```
+
+두 스킬이 있으면 지원서와 자소서를 함께 준비합니다. 한쪽만 설치해도 작동합니다. 자소서만 설정하려면 `$tailored-jasoseo 초기 설정해줘`를 입력하세요. 브라우저가 필요 없습니다.
+
+1. 개인 폴더는 기본적으로 `~/JobApplications`입니다. 다른 위치를 원하면 첫 요청에 경로를 적고 이후에도 그 폴더에서 작업하세요. Git 저장소 밖의 개인 폴더를 사용하세요.
+2. 이력서나 기존 자소서를 제공하거나 `원본자료/`에 넣으세요. 이미 모아 둔 폴더를 지정해도 됩니다. Codex가 읽을 수 있는 자료에서 프로필, 직무별 경험, 증빙 파일 목록을 정리하고 부족한 내용만 질문합니다.
+3. 자소서 자료는 같은 폴더 아래 `자소서/`에 정리합니다. 기존 글과 피드백이 있으면 검증된 경험과 문체 선호를 구분해 기록합니다.
+4. 지원서 작업은 기본적으로 [EgoLite](https://www.egolite.ai/document/en/docs/codex)를 사용합니다. 최초 설치와 앱의 첫 실행 설정은 직접 마쳐 주세요. Codex가 ego-browser 연결을 점검하고, 공고 링크가 있으면 공고를 읽어 준비 상태를 확인합니다. Chrome 등 다른 브라우저를 지정해도 됩니다. 운영체제 기본값은 바꾸지 않습니다.
+
+초기 설정은 지원서를 입력하거나 제출하지 않습니다. 같은 요청을 다시 하면 기존 기록을 유지하면서 부족한 부분을 이어갑니다. Python 3.9 이상에서는 동봉한 스크립트가 폴더와 빈 양식을 만들고, 자료 분석과 브라우저 점검은 Codex가 진행합니다. Python이 없으면 Codex가 파일을 직접 준비합니다.
 
 ## 사용 예시
 
 ```text
-$apply 크롬에 열린 채용 공고와 내 자료 폴더를 확인하고 지원서를 작성해줘. 최종제출 전까지만 진행해.
+$apply EgoLite에서 지정한 채용 공고와 내 자료 폴더를 확인하고 지원서를 작성해줘. 최종제출 전까지만 진행해.
 
 $tailored-jasoseo 내 이력서와 경험 정리를 바탕으로 이 회사의 실제 자소서 문항에 맞는 답변을 작성해줘.
 ```

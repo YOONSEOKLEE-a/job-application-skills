@@ -1,20 +1,24 @@
 ---
 name: tailored-jasoseo
-description: Use when the user wants a company-specific self-introduction, jasoseo, cover letter, or application essay based on their own past applications, resume, portfolio, interview notes, or personal records, or wants to collect and archive their application essays as Markdown. Uses Obsidian as the long-term knowledge base, NotebookLM as the writing-rules research layer, maps role requirements to evidence, and drafts tailored answers without inventing facts.
+description: Run first-time setup for 자소서 초기 설정 and 온보딩. Use when the user wants a company-specific self-introduction, jasoseo, cover letter, or application essay based on their own past applications, resume, portfolio, interview notes, or personal records, or wants to collect and archive their application essays as Markdown. Uses Obsidian as the long-term knowledge base, NotebookLM as the writing-rules research layer, maps role requirements to evidence, and drafts tailored answers without inventing facts.
 ---
 
 # Tailored Jasoseo
 
 ## Shared Package and Private Data
 
-This package contains workflow instructions, blank templates, and two generic local helpers. It contains no candidate profile, personal essays, past feedback, login records, external example corpus, or Git history from a private source repository.
+This package contains workflow instructions, blank templates, and three generic local helpers. It contains no candidate profile, personal essays, past feedback, login records, external example corpus, or Git history from a private source repository.
 
-- Choose a private data directory outside this repository using the user's existing Obsidian vault, explicit materials folder, or a local `private-data/` folder excluded from Git. `$DATA_DIR` below means that directory; it is a path placeholder, not a preconfigured account or environment variable.
+- Choose a private data directory outside this repository using the user's existing Obsidian vault, explicit materials folder, or `~/JobApplications/자소서`. `$DATA_DIR` below means that directory; it is a path placeholder, not a preconfigured account or environment variable.
 - Copy only the needed blank files from `assets/templates/` into that private directory. All `$DATA_DIR/` paths below are private data, never bundled personal references. Resolve relative source pointers from the private data location.
 - Read local project instructions and the current user's experience priorities before choosing stories. Do not inherit another person's role, facts, or preferences.
 - Persist personal facts, feedback, and outcomes only when the user has authorized that storage. Otherwise keep working notes within the current task. Do not write personal data back into the installed skill or this public repository.
 - Obsidian, NotebookLM, `humanize-korean`, and document-rendering tools are optional integrations. Use available local/manual alternatives and accurately report missing integrations. Do not upload private materials to an external service without user authorization.
-- The bundled helpers are `scripts/count_jasoseo_sections.py` and `scripts/export_jasoseo_docx.py`. Research discovery, project synchronization, example ranking, and comparative QC use manual fallbacks in this shared edition.
+- The bundled helpers are `scripts/onboard.py`, `scripts/count_jasoseo_sections.py` and `scripts/export_jasoseo_docx.py`. Research discovery, project synchronization, example ranking, and comparative QC use manual fallbacks in this shared edition.
+
+## First run
+
+For `$tailored-jasoseo 초기 설정해줘`, an onboarding request from apply, or a first drafting task without a profile, follow [자소서 초기 설정](references/onboarding.md). For setup alone, stop after reporting readiness. For later tasks, use the existing private directory or `~/JobApplications/자소서` by default. Resolve shared facts from the parent folder's 지원자_통합프로필.md when available. Do not require browser setup for writing.
 
 ## Overview
 
